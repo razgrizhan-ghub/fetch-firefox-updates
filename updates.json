@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "fetch-helper@edwin.local": {
+      "updates": [
+        {
+          "version": "1.0.9",
+          "update_link": "https://github.com/razgrizhan-ghub/fetch-firefox-updates/releases/download/v1.0.9/fetch-helper-1.0.9.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
